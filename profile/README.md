@@ -57,7 +57,7 @@ Tres ingenieros en Montevideo. Las personas que diseñan tu sistema son las mism
 
 - **Agustín Guerra** · Backend, datos y agentes de IA
 - **Federico Conde** · Full stack, interfaces y agentes de IA
-- **Diego Marín** · Frontend y producto
+- **Diego Marin** · Frontend y producto
 
 ## Hablemos
 
